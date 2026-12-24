@@ -1,0 +1,5 @@
+recursive-include cn_calendar *.py
+include README.md
+include CHANGELOG.md
+include LICENSE
+include tests/*.py
